@@ -67,7 +67,7 @@ mv gradle.properties.temp gradle.properties
 rm -rf "${FABRIC_LIBS_DIR}"
 
 
-./gradlew remapJar
+./gradlew jar
 
 git commit -am "*** Release ${RELEASE_VERSION} ***"
 #git tag "${RELEASE_VERSION}"
